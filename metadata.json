@@ -1,0 +1,7 @@
+{
+  "name": "CourseCheck: Instructional Design QA Center",
+  "description": "An automated Quality Assurance tool for instructional designers and project managers to streamline learning material reviews, ensuring pedagogical alignment, accessibility, and content quality.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
